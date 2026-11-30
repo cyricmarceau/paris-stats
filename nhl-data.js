@@ -1,5 +1,5 @@
 window.NHL_DATA = {
-  "generatedAt": "2026-11-30T02:44:13.527Z",
+  "generatedAt": "2026-11-30T04:32:08.453Z",
   "season": "2026-27",
   "source": "ESPN",
   "league": "nhl",
