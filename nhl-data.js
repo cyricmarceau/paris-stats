@@ -1,5 +1,5 @@
 window.NHL_DATA = {
-  "generatedAt": "2026-12-10T11:35:12.755Z",
+  "generatedAt": "2026-12-11T04:25:13.663Z",
   "season": "2026-27",
   "source": "ESPN",
   "league": "nhl",
@@ -4218,179 +4218,125 @@ window.NHL_DATA = {
       "awayId": "18",
       "homeScore": 6,
       "awayScore": 3
-    }
-  ],
-  "upcoming": [
+    },
     {
       "id": "401892894",
       "date": "2026-12-11T00:00:00.000Z",
       "homeId": "2",
       "awayId": "6",
-      "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": -102,
-        "awayMoneyline": -118,
-        "spread": 1.5,
-        "total": 6.5
-      }
+      "homeScore": 1,
+      "awayScore": 3
     },
     {
       "id": "401892895",
       "date": "2026-12-11T00:00:00.000Z",
       "homeId": "10",
       "awayId": "25",
-      "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": -162,
-        "awayMoneyline": 136,
-        "spread": -1.5,
-        "total": 6.5
-      }
+      "homeScore": 3,
+      "awayScore": 4,
+      "ot": true
     },
     {
       "id": "401892896",
       "date": "2026-12-11T00:00:00.000Z",
       "homeId": "14",
       "awayId": "37",
-      "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": -125,
-        "awayMoneyline": 105,
-        "spread": -1.5,
-        "total": 5.5
-      }
+      "homeScore": 5,
+      "awayScore": 2
     },
     {
       "id": "401892897",
       "date": "2026-12-11T00:00:00.000Z",
       "homeId": "20",
       "awayId": "1",
-      "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": -155,
-        "awayMoneyline": 130,
-        "spread": -1.5,
-        "total": 5.5
-      }
+      "homeScore": 1,
+      "awayScore": 5
     },
     {
       "id": "401892898",
       "date": "2026-12-11T00:00:00.000Z",
       "homeId": "26",
       "awayId": "16",
-      "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": -180,
-        "awayMoneyline": 150,
-        "spread": -1.5,
-        "total": 6.5
-      }
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "id": "401892899",
       "date": "2026-12-11T00:00:00.000Z",
       "homeId": "12",
       "awayId": "3",
-      "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": -175,
-        "awayMoneyline": 145,
-        "spread": -1.5,
-        "total": 6.5
-      }
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "id": "401892900",
       "date": "2026-12-11T00:00:00.000Z",
       "homeId": "29",
       "awayId": "30",
-      "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": 136,
-        "awayMoneyline": -162,
-        "spread": 1.5,
-        "total": 5.5
-      }
+      "homeScore": 7,
+      "awayScore": 4
     },
     {
       "id": "401892901",
       "date": "2026-12-11T00:00:00.000Z",
       "homeId": "28",
       "awayId": "4",
-      "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": -230,
-        "awayMoneyline": 190,
-        "spread": -1.5,
-        "total": 6.5
-      }
-    },
-    {
-      "id": "401892902",
-      "date": "2026-12-11T02:00:00.000Z",
-      "homeId": "129764",
-      "awayId": "19",
-      "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": -130,
-        "awayMoneyline": 110,
-        "spread": -1.5,
-        "total": 6.5
-      }
-    },
-    {
-      "id": "401892903",
-      "date": "2026-12-11T02:00:00.000Z",
-      "homeId": "22",
-      "awayId": "27",
-      "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": 195,
-        "awayMoneyline": -238,
-        "spread": 1.5,
-        "total": 6.5
-      }
-    },
-    {
-      "id": "401892904",
-      "date": "2026-12-11T02:30:00.000Z",
-      "homeId": "124292",
-      "awayId": "23",
-      "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": 150,
-        "awayMoneyline": -180,
-        "spread": 1.5,
-        "total": 6.5
-      }
-    },
+      "homeScore": 5,
+      "awayScore": 2
+    }
+  ],
+  "upcoming": [
     {
       "id": "401892905",
       "date": "2026-12-12T00:00:00.000Z",
       "homeId": "5",
       "awayId": "13",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -118,
+        "awayMoneyline": -102,
+        "spread": -1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401892906",
       "date": "2026-12-12T00:00:00.000Z",
       "homeId": "15",
       "awayId": "3",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -185,
+        "awayMoneyline": 154,
+        "spread": -1.5,
+        "total": 5.5
+      }
     },
     {
       "id": "401892907",
       "date": "2026-12-12T00:00:00.000Z",
       "homeId": "7",
       "awayId": "12",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -380,
+        "awayMoneyline": 300,
+        "spread": -1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401892908",
       "date": "2026-12-12T03:00:00.000Z",
       "homeId": "18",
       "awayId": "8",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": 110,
+        "awayMoneyline": -130,
+        "spread": 1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401892909",
@@ -4649,6 +4595,62 @@ window.NHL_DATA = {
       "date": "2026-12-17T03:00:00.000Z",
       "homeId": "37",
       "awayId": "18",
+      "odds": null
+    },
+    {
+      "id": "401892946",
+      "date": "2026-12-18T00:00:00.000Z",
+      "homeId": "1",
+      "awayId": "19",
+      "odds": null
+    },
+    {
+      "id": "401892947",
+      "date": "2026-12-18T00:00:00.000Z",
+      "homeId": "20",
+      "awayId": "3",
+      "odds": null
+    },
+    {
+      "id": "401892949",
+      "date": "2026-12-18T00:00:00.000Z",
+      "homeId": "16",
+      "awayId": "8",
+      "odds": null
+    },
+    {
+      "id": "401892950",
+      "date": "2026-12-18T00:00:00.000Z",
+      "homeId": "23",
+      "awayId": "5",
+      "odds": null
+    },
+    {
+      "id": "401892951",
+      "date": "2026-12-18T00:00:00.000Z",
+      "homeId": "29",
+      "awayId": "124292",
+      "odds": null
+    },
+    {
+      "id": "401892948",
+      "date": "2026-12-18T00:30:00.000Z",
+      "homeId": "11",
+      "awayId": "21",
+      "odds": null
+    },
+    {
+      "id": "401892952",
+      "date": "2026-12-18T01:00:00.000Z",
+      "homeId": "6",
+      "awayId": "9",
+      "odds": null
+    },
+    {
+      "id": "401892953",
+      "date": "2026-12-18T02:00:00.000Z",
+      "homeId": "129764",
+      "awayId": "7",
       "odds": null
     }
   ]
