@@ -1,5 +1,5 @@
 window.NBA_DATA = {
-  "generatedAt": "2026-12-11T04:24:39.614Z",
+  "generatedAt": "2026-12-11T12:20:31.334Z",
   "season": "2026-27",
   "source": "ESPN",
   "teams": [
@@ -2984,6 +2984,46 @@ window.NBA_DATA = {
       "awayId": "22",
       "homeScore": 129,
       "awayScore": 95
+    },
+    {
+      "id": "401937113",
+      "date": "2026-12-11T02:00:00.000Z",
+      "homeId": "21",
+      "awayId": "25",
+      "homeScore": 104,
+      "awayScore": 123
+    },
+    {
+      "id": "401937114",
+      "date": "2026-12-11T03:00:00.000Z",
+      "homeId": "9",
+      "awayId": "7",
+      "homeScore": 142,
+      "awayScore": 117
+    },
+    {
+      "id": "401937115",
+      "date": "2026-12-11T03:00:00.000Z",
+      "homeId": "13",
+      "awayId": "26",
+      "homeScore": 119,
+      "awayScore": 120
+    },
+    {
+      "id": "401937116",
+      "date": "2026-12-11T03:00:00.000Z",
+      "homeId": "23",
+      "awayId": "16",
+      "homeScore": 109,
+      "awayScore": 106
+    },
+    {
+      "id": "401937117",
+      "date": "2026-12-11T03:30:00.000Z",
+      "homeId": "12",
+      "awayId": "10",
+      "homeScore": 113,
+      "awayScore": 127
     }
   ],
   "upcoming": [
@@ -2996,8 +3036,8 @@ window.NBA_DATA = {
         "provider": "DraftKings",
         "homeMoneyline": 110,
         "awayMoneyline": -130,
-        "spread": 1.5,
-        "total": 211.5
+        "spread": 2.5,
+        "total": 213.5
       }
     },
     {
