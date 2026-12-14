@@ -1,5 +1,5 @@
 window.NHL_DATA = {
-  "generatedAt": "2026-12-14T02:30:03.919Z",
+  "generatedAt": "2026-12-14T11:00:17.351Z",
   "season": "2026-27",
   "source": "ESPN",
   "league": "nhl",
@@ -4467,6 +4467,22 @@ window.NHL_DATA = {
       "awayId": "29",
       "homeScore": 2,
       "awayScore": 1
+    },
+    {
+      "id": "401892924",
+      "date": "2026-12-14T00:00:00.000Z",
+      "homeId": "21",
+      "awayId": "25",
+      "homeScore": 3,
+      "awayScore": 4
+    },
+    {
+      "id": "401892925",
+      "date": "2026-12-14T01:00:00.000Z",
+      "homeId": "19",
+      "awayId": "20",
+      "homeScore": 2,
+      "awayScore": 7
     }
   ],
   "upcoming": [
@@ -4476,7 +4492,7 @@ window.NHL_DATA = {
       "homeId": "14",
       "awayId": "2",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "homeMoneyline": -175,
         "awayMoneyline": 145,
         "spread": -1.5,
@@ -4489,7 +4505,7 @@ window.NHL_DATA = {
       "homeId": "15",
       "awayId": "26",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "homeMoneyline": 114,
         "awayMoneyline": -135,
         "spread": 1.5,
@@ -4502,9 +4518,9 @@ window.NHL_DATA = {
       "homeId": "10",
       "awayId": "6",
       "odds": {
-        "provider": "Draft Kings",
-        "homeMoneyline": -122,
-        "awayMoneyline": 102,
+        "provider": "DraftKings",
+        "homeMoneyline": -115,
+        "awayMoneyline": -105,
         "spread": -1.5,
         "total": 6.5
       }
@@ -4515,7 +4531,7 @@ window.NHL_DATA = {
       "homeId": "17",
       "awayId": "129764",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "homeMoneyline": -148,
         "awayMoneyline": 124,
         "spread": -1.5,
@@ -4528,7 +4544,7 @@ window.NHL_DATA = {
       "homeId": "18",
       "awayId": "22",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "homeMoneyline": -218,
         "awayMoneyline": 180,
         "spread": -1.5,
