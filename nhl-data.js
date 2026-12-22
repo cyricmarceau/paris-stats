@@ -1,5 +1,5 @@
 window.NHL_DATA = {
-  "generatedAt": "2026-12-22T04:17:10.788Z",
+  "generatedAt": "2026-12-22T17:58:59.758Z",
   "season": "2026-27",
   "source": "ESPN",
   "league": "nhl",
@@ -4961,6 +4961,22 @@ window.NHL_DATA = {
       "homeScore": 3,
       "awayScore": 4,
       "ot": true
+    },
+    {
+      "id": "401892981",
+      "date": "2026-12-22T02:00:00.000Z",
+      "homeId": "22",
+      "awayId": "129764",
+      "homeScore": 5,
+      "awayScore": 1
+    },
+    {
+      "id": "401892982",
+      "date": "2026-12-22T03:00:00.000Z",
+      "homeId": "37",
+      "awayId": "7",
+      "homeScore": 4,
+      "awayScore": 1
     }
   ],
   "upcoming": [
@@ -4970,11 +4986,11 @@ window.NHL_DATA = {
       "homeId": "20",
       "awayId": "19",
       "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": -245,
-        "awayMoneyline": 200,
+        "provider": "Draft Kings",
+        "homeMoneyline": -238,
+        "awayMoneyline": 195,
         "spread": -1.5,
-        "total": 6.5
+        "total": 5.5
       }
     },
     {
@@ -4983,9 +4999,9 @@ window.NHL_DATA = {
       "homeId": "12",
       "awayId": "1",
       "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": -110,
-        "awayMoneyline": -110,
+        "provider": "Draft Kings",
+        "homeMoneyline": -105,
+        "awayMoneyline": -115,
         "spread": 1.5,
         "total": 6.5
       }
@@ -4996,7 +5012,7 @@ window.NHL_DATA = {
       "homeId": "13",
       "awayId": "11",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "homeMoneyline": 136,
         "awayMoneyline": -162,
         "spread": 1.5,
@@ -5009,7 +5025,7 @@ window.NHL_DATA = {
       "homeId": "16",
       "awayId": "2",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "homeMoneyline": -102,
         "awayMoneyline": -118,
         "spread": 1.5,
@@ -5022,7 +5038,7 @@ window.NHL_DATA = {
       "homeId": "29",
       "awayId": "10",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "homeMoneyline": 136,
         "awayMoneyline": -162,
         "spread": 1.5,
@@ -5035,7 +5051,7 @@ window.NHL_DATA = {
       "homeId": "5",
       "awayId": "21",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "homeMoneyline": -155,
         "awayMoneyline": 130,
         "spread": -1.5,
@@ -5048,11 +5064,11 @@ window.NHL_DATA = {
       "homeId": "27",
       "awayId": "28",
       "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": -155,
-        "awayMoneyline": 130,
+        "provider": "Draft Kings",
+        "homeMoneyline": -175,
+        "awayMoneyline": 145,
         "spread": -1.5,
-        "total": 5.5
+        "total": 6.5
       }
     },
     {
@@ -5061,9 +5077,9 @@ window.NHL_DATA = {
       "homeId": "9",
       "awayId": "3",
       "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": -245,
-        "awayMoneyline": 200,
+        "provider": "Draft Kings",
+        "homeMoneyline": -230,
+        "awayMoneyline": 190,
         "spread": -1.5,
         "total": 5.5
       }
@@ -5074,7 +5090,7 @@ window.NHL_DATA = {
       "homeId": "30",
       "awayId": "8",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "homeMoneyline": -192,
         "awayMoneyline": 160,
         "spread": -1.5,
@@ -5087,9 +5103,9 @@ window.NHL_DATA = {
       "homeId": "25",
       "awayId": "37",
       "odds": {
-        "provider": "DraftKings",
-        "homeMoneyline": 102,
-        "awayMoneyline": -122,
+        "provider": "Draft Kings",
+        "homeMoneyline": -102,
+        "awayMoneyline": -118,
         "spread": 1.5,
         "total": 6.5
       }
@@ -5100,7 +5116,7 @@ window.NHL_DATA = {
       "homeId": "124292",
       "awayId": "18",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "homeMoneyline": 102,
         "awayMoneyline": -122,
         "spread": 1.5,
