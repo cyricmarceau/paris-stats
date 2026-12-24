@@ -1,5 +1,5 @@
 window.NHL_DATA = {
-  "generatedAt": "2026-12-24T01:29:40.925Z",
+  "generatedAt": "2026-12-24T03:43:41.508Z",
   "season": "2026-27",
   "source": "ESPN",
   "league": "nhl",
@@ -5408,6 +5408,20 @@ window.NHL_DATA = {
       "date": "2026-12-31T00:30:00.000Z",
       "homeId": "1",
       "awayId": "6",
+      "odds": null
+    },
+    {
+      "id": "401893033",
+      "date": "2026-12-31T02:30:00.000Z",
+      "homeId": "22",
+      "awayId": "124292",
+      "odds": null
+    },
+    {
+      "id": "401893034",
+      "date": "2026-12-31T03:00:00.000Z",
+      "homeId": "8",
+      "awayId": "21",
       "odds": null
     }
   ]
