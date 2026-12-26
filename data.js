@@ -1,5 +1,5 @@
 window.NBA_DATA = {
-  "generatedAt": "2026-12-26T01:11:48.919Z",
+  "generatedAt": "2026-12-26T03:23:15.308Z",
   "season": "2026-27",
   "source": "ESPN",
   "teams": [
@@ -3842,9 +3842,9 @@ window.NBA_DATA = {
       "awayId": "7",
       "odds": {
         "provider": "DraftKings",
-        "homeMoneyline": 155,
-        "awayMoneyline": -185,
-        "spread": 4.5,
+        "homeMoneyline": 131,
+        "awayMoneyline": -156,
+        "spread": 3.5,
         "total": 235.5
       }
     },
@@ -3853,35 +3853,65 @@ window.NBA_DATA = {
       "date": "2026-12-26T18:00:00.000Z",
       "homeId": "27",
       "awayId": "22",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": 186,
+        "awayMoneyline": -224,
+        "spread": 5.5,
+        "total": 223.5
+      }
     },
     {
       "id": "401910188",
       "date": "2026-12-26T20:30:00.000Z",
       "homeId": "1",
       "awayId": "30",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -178,
+        "awayMoneyline": 149,
+        "spread": -4.5,
+        "total": 214.5
+      }
     },
     {
       "id": "401910189",
       "date": "2026-12-26T22:00:00.000Z",
       "homeId": "26",
       "awayId": "11",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": 125,
+        "awayMoneyline": -148,
+        "spread": 2.5,
+        "total": 233.5
+      }
     },
     {
       "id": "401910190",
       "date": "2026-12-26T23:00:00.000Z",
       "homeId": "17",
       "awayId": "3",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -141,
+        "awayMoneyline": 119,
+        "spread": -2.5,
+        "total": 225.5
+      }
     },
     {
       "id": "401910191",
       "date": "2026-12-27T00:00:00.000Z",
       "homeId": "19",
       "awayId": "28",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -148,
+        "awayMoneyline": 125,
+        "spread": -3.5,
+        "total": 216.5
+      }
     },
     {
       "id": "401910192",
@@ -3895,14 +3925,26 @@ window.NBA_DATA = {
       "date": "2026-12-27T01:00:00.000Z",
       "homeId": "6",
       "awayId": "21",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -161,
+        "awayMoneyline": 135,
+        "spread": -3.5,
+        "total": 222.5
+      }
     },
     {
       "id": "401910194",
       "date": "2026-12-27T03:30:00.000Z",
       "homeId": "12",
       "awayId": "29",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": 276,
+        "awayMoneyline": -344,
+        "spread": 8.5,
+        "total": 220.5
+      }
     },
     {
       "id": "401910195",
@@ -4210,6 +4252,20 @@ window.NBA_DATA = {
       "date": "2027-01-02T01:00:00.000Z",
       "homeId": "15",
       "awayId": "20",
+      "odds": null
+    },
+    {
+      "id": "401910239",
+      "date": "2027-01-02T01:30:00.000Z",
+      "homeId": "10",
+      "awayId": "6",
+      "odds": null
+    },
+    {
+      "id": "401910240",
+      "date": "2027-01-02T02:30:00.000Z",
+      "homeId": "26",
+      "awayId": "2",
       "odds": null
     }
   ]

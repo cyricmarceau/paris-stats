@@ -1,5 +1,5 @@
 window.NHL_DATA = {
-  "generatedAt": "2026-12-26T01:12:27.462Z",
+  "generatedAt": "2026-12-26T03:23:53.288Z",
   "season": "2026-27",
   "source": "ESPN",
   "league": "nhl",
@@ -5130,8 +5130,8 @@ window.NHL_DATA = {
       "awayId": "16",
       "odds": {
         "provider": "DraftKings",
-        "homeMoneyline": -325,
-        "awayMoneyline": 260,
+        "homeMoneyline": -345,
+        "awayMoneyline": 275,
         "spread": -1.5,
         "total": 6.5
       }
