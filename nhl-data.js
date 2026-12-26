@@ -1,5 +1,5 @@
 window.NHL_DATA = {
-  "generatedAt": "2026-12-25T17:46:33.883Z",
+  "generatedAt": "2026-12-26T01:12:27.462Z",
   "season": "2026-27",
   "source": "ESPN",
   "league": "nhl",
@@ -5478,6 +5478,41 @@ window.NHL_DATA = {
       "date": "2027-01-01T02:00:00.000Z",
       "homeId": "9",
       "awayId": "13",
+      "odds": null
+    },
+    {
+      "id": "401893042",
+      "date": "2027-01-01T19:00:00.000Z",
+      "homeId": "27",
+      "awayId": "26",
+      "odds": null
+    },
+    {
+      "id": "401893043",
+      "date": "2027-01-01T20:00:00.000Z",
+      "homeId": "4",
+      "awayId": "1",
+      "odds": null
+    },
+    {
+      "id": "401893044",
+      "date": "2027-01-01T21:00:00.000Z",
+      "homeId": "25",
+      "awayId": "11",
+      "odds": null
+    },
+    {
+      "id": "401893045",
+      "date": "2027-01-01T21:00:00.000Z",
+      "homeId": "18",
+      "awayId": "15",
+      "odds": null
+    },
+    {
+      "id": "401893046",
+      "date": "2027-01-01T23:00:00.000Z",
+      "homeId": "16",
+      "awayId": "30",
       "odds": null
     }
   ]
