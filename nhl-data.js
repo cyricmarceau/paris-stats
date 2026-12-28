@@ -1,5 +1,5 @@
 window.NHL_DATA = {
-  "generatedAt": "2026-12-28T01:07:18.882Z",
+  "generatedAt": "2026-12-28T03:21:25.838Z",
   "season": "2026-27",
   "source": "ESPN",
   "league": "nhl",
@@ -5174,6 +5174,40 @@ window.NHL_DATA = {
       "awayId": "13",
       "homeScore": 2,
       "awayScore": 4
+    },
+    {
+      "id": "401893006",
+      "date": "2026-12-27T23:00:00.000Z",
+      "homeId": "29",
+      "awayId": "6",
+      "homeScore": 3,
+      "awayScore": 4,
+      "ot": true
+    },
+    {
+      "id": "401893008",
+      "date": "2026-12-28T00:00:00.000Z",
+      "homeId": "10",
+      "awayId": "9",
+      "homeScore": 3,
+      "awayScore": 2,
+      "ot": true
+    },
+    {
+      "id": "401893009",
+      "date": "2026-12-28T00:00:00.000Z",
+      "homeId": "11",
+      "awayId": "1",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "id": "401893010",
+      "date": "2026-12-28T00:00:00.000Z",
+      "homeId": "12",
+      "awayId": "14",
+      "homeScore": 2,
+      "awayScore": 1
     }
   ],
   "upcoming": [
@@ -5183,7 +5217,7 @@ window.NHL_DATA = {
       "homeId": "30",
       "awayId": "37",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "homeMoneyline": -142,
         "awayMoneyline": 120,
         "spread": -1.5,
@@ -5196,7 +5230,7 @@ window.NHL_DATA = {
       "homeId": "2",
       "awayId": "5",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "homeMoneyline": -142,
         "awayMoneyline": 120,
         "spread": -1.5,
@@ -5209,7 +5243,7 @@ window.NHL_DATA = {
       "homeId": "26",
       "awayId": "27",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "homeMoneyline": -175,
         "awayMoneyline": 145,
         "spread": -1.5,
@@ -5222,7 +5256,7 @@ window.NHL_DATA = {
       "homeId": "23",
       "awayId": "6",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "homeMoneyline": -155,
         "awayMoneyline": 130,
         "spread": -1.5,
@@ -5235,7 +5269,7 @@ window.NHL_DATA = {
       "homeId": "7",
       "awayId": "20",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "homeMoneyline": -192,
         "awayMoneyline": 160,
         "spread": -1.5,
@@ -5248,7 +5282,7 @@ window.NHL_DATA = {
       "homeId": "28",
       "awayId": "18",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "homeMoneyline": -148,
         "awayMoneyline": 124,
         "spread": -1.5,
@@ -5261,7 +5295,7 @@ window.NHL_DATA = {
       "homeId": "22",
       "awayId": "8",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "homeMoneyline": 195,
         "awayMoneyline": -238,
         "spread": 1.5,
