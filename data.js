@@ -1,5 +1,5 @@
 window.NBA_DATA = {
-  "generatedAt": "2026-12-29T04:58:24.217Z",
+  "generatedAt": "2026-12-29T18:50:15.767Z",
   "season": "2026-27",
   "source": "ESPN",
   "teams": [
@@ -4032,6 +4032,14 @@ window.NBA_DATA = {
       "awayId": "9",
       "homeScore": 110,
       "awayScore": 107
+    },
+    {
+      "id": "401910210",
+      "date": "2026-12-29T03:30:00.000Z",
+      "homeId": "7",
+      "awayId": "16",
+      "homeScore": 101,
+      "awayScore": 113
     }
   ],
   "upcoming": [
@@ -4041,11 +4049,11 @@ window.NBA_DATA = {
       "homeId": "1",
       "awayId": "4",
       "odds": {
-        "provider": "Draft Kings",
-        "homeMoneyline": -196,
-        "awayMoneyline": 164,
+        "provider": "DraftKings",
+        "homeMoneyline": -216,
+        "awayMoneyline": 180,
         "spread": -5.5,
-        "total": 231.5
+        "total": 233.5
       }
     },
     {
@@ -4054,11 +4062,11 @@ window.NBA_DATA = {
       "homeId": "30",
       "awayId": "19",
       "odds": {
-        "provider": "Draft Kings",
-        "homeMoneyline": -115,
-        "awayMoneyline": -103,
+        "provider": "DraftKings",
+        "homeMoneyline": -117,
+        "awayMoneyline": -101,
         "spread": -1.5,
-        "total": 204.5
+        "total": 202.5
       }
     },
     {
@@ -4067,11 +4075,11 @@ window.NBA_DATA = {
       "homeId": "11",
       "awayId": "12",
       "odds": {
-        "provider": "Draft Kings",
-        "homeMoneyline": -277,
-        "awayMoneyline": 226,
-        "spread": -7.5,
-        "total": 224.5
+        "provider": "DraftKings",
+        "homeMoneyline": -394,
+        "awayMoneyline": 311,
+        "spread": -9.5,
+        "total": 221.5
       }
     },
     {
@@ -4080,11 +4088,11 @@ window.NBA_DATA = {
       "homeId": "6",
       "awayId": "14",
       "odds": {
-        "provider": "Draft Kings",
-        "homeMoneyline": -101,
-        "awayMoneyline": -117,
+        "provider": "DraftKings",
+        "homeMoneyline": 103,
+        "awayMoneyline": -122,
         "spread": 1.5,
-        "total": 232.5
+        "total": 230.5
       }
     },
     {
@@ -4093,11 +4101,11 @@ window.NBA_DATA = {
       "homeId": "29",
       "awayId": "24",
       "odds": {
-        "provider": "Draft Kings",
-        "homeMoneyline": 159,
-        "awayMoneyline": -191,
-        "spread": 4.5,
-        "total": 217.5
+        "provider": "DraftKings",
+        "homeMoneyline": 145,
+        "awayMoneyline": -173,
+        "spread": 3.5,
+        "total": 218.5
       }
     },
     {
@@ -4106,11 +4114,11 @@ window.NBA_DATA = {
       "homeId": "25",
       "awayId": "15",
       "odds": {
-        "provider": "Draft Kings",
-        "homeMoneyline": -640,
-        "awayMoneyline": 468,
+        "provider": "DraftKings",
+        "homeMoneyline": -620,
+        "awayMoneyline": 454,
         "spread": -12.5,
-        "total": 224.5
+        "total": 226.5
       }
     },
     {
@@ -4119,11 +4127,11 @@ window.NBA_DATA = {
       "homeId": "22",
       "awayId": "17",
       "odds": {
-        "provider": "Draft Kings",
-        "homeMoneyline": -241,
-        "awayMoneyline": 199,
-        "spread": -6.5,
-        "total": 221.5
+        "provider": "DraftKings",
+        "homeMoneyline": -373,
+        "awayMoneyline": 296,
+        "spread": -9.5,
+        "total": 223.5
       }
     },
     {
@@ -4132,11 +4140,11 @@ window.NBA_DATA = {
       "homeId": "23",
       "awayId": "20",
       "odds": {
-        "provider": "Draft Kings",
-        "homeMoneyline": 267,
-        "awayMoneyline": -332,
+        "provider": "DraftKings",
+        "homeMoneyline": 281,
+        "awayMoneyline": -352,
         "spread": 8.5,
-        "total": 227.5
+        "total": 229.5
       }
     },
     {
@@ -4145,9 +4153,9 @@ window.NBA_DATA = {
       "homeId": "13",
       "awayId": "10",
       "odds": {
-        "provider": "Draft Kings",
-        "homeMoneyline": 106,
-        "awayMoneyline": -125,
+        "provider": "DraftKings",
+        "homeMoneyline": 108,
+        "awayMoneyline": -128,
         "spread": 1.5,
         "total": 225.5
       }
