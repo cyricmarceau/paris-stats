@@ -1,5 +1,5 @@
 window.NHL_DATA = {
-  "generatedAt": "2027-01-01T04:04:01.270Z",
+  "generatedAt": "2027-01-01T18:52:56.796Z",
   "season": "2026-27",
   "source": "ESPN",
   "league": "nhl",
@@ -5460,6 +5460,14 @@ window.NHL_DATA = {
       "awayId": "28",
       "homeScore": 5,
       "awayScore": 2
+    },
+    {
+      "id": "401893041",
+      "date": "2027-01-01T02:00:00.000Z",
+      "homeId": "9",
+      "awayId": "13",
+      "homeScore": 4,
+      "awayScore": 5
     }
   ],
   "upcoming": [
@@ -5470,8 +5478,8 @@ window.NHL_DATA = {
       "awayId": "26",
       "odds": {
         "provider": "DraftKings",
-        "homeMoneyline": 105,
-        "awayMoneyline": -125,
+        "homeMoneyline": 124,
+        "awayMoneyline": -148,
         "spread": 1.5,
         "total": 6.5
       }
@@ -5483,8 +5491,8 @@ window.NHL_DATA = {
       "awayId": "1",
       "odds": {
         "provider": "DraftKings",
-        "homeMoneyline": 130,
-        "awayMoneyline": -155,
+        "homeMoneyline": 114,
+        "awayMoneyline": -135,
         "spread": 1.5,
         "total": 6.5
       }
@@ -5509,8 +5517,8 @@ window.NHL_DATA = {
       "awayId": "15",
       "odds": {
         "provider": "DraftKings",
-        "homeMoneyline": -108,
-        "awayMoneyline": -112,
+        "homeMoneyline": -118,
+        "awayMoneyline": -102,
         "spread": -1.5,
         "total": 6.5
       }
@@ -5522,8 +5530,8 @@ window.NHL_DATA = {
       "awayId": "30",
       "odds": {
         "provider": "DraftKings",
-        "homeMoneyline": 160,
-        "awayMoneyline": -192,
+        "homeMoneyline": 190,
+        "awayMoneyline": -230,
         "spread": 1.5,
         "total": 6.5
       }
@@ -5533,98 +5541,182 @@ window.NHL_DATA = {
       "date": "2027-01-02T18:00:00.000Z",
       "homeId": "26",
       "awayId": "10",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -130,
+        "awayMoneyline": 110,
+        "spread": -1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401893047",
       "date": "2027-01-02T20:30:00.000Z",
       "homeId": "5",
       "awayId": "6",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": 120,
+        "awayMoneyline": -142,
+        "spread": 1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401893049",
       "date": "2027-01-03T00:00:00.000Z",
       "homeId": "20",
       "awayId": "2",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -130,
+        "awayMoneyline": 110,
+        "spread": -1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401893050",
       "date": "2027-01-03T00:00:00.000Z",
       "homeId": "23",
       "awayId": "14",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -135,
+        "awayMoneyline": 114,
+        "spread": -1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401893051",
       "date": "2027-01-03T00:00:00.000Z",
       "homeId": "7",
       "awayId": "27",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -305,
+        "awayMoneyline": 245,
+        "spread": -1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401893052",
       "date": "2027-01-03T00:00:00.000Z",
       "homeId": "29",
       "awayId": "1",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -142,
+        "awayMoneyline": 120,
+        "spread": -1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401893053",
       "date": "2027-01-03T00:00:00.000Z",
       "homeId": "30",
       "awayId": "19",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -155,
+        "awayMoneyline": 130,
+        "spread": -1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401893054",
       "date": "2027-01-03T00:00:00.000Z",
       "homeId": "28",
       "awayId": "3",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -170,
+        "awayMoneyline": 142,
+        "spread": -1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401893055",
       "date": "2027-01-03T00:00:00.000Z",
       "homeId": "18",
       "awayId": "21",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": 110,
+        "awayMoneyline": -130,
+        "spread": 1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401893056",
       "date": "2027-01-03T01:00:00.000Z",
       "homeId": "9",
       "awayId": "4",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -310,
+        "awayMoneyline": 250,
+        "spread": -1.5,
+        "total": 5.5
+      }
     },
     {
       "id": "401893057",
       "date": "2027-01-03T02:00:00.000Z",
       "homeId": "8",
       "awayId": "11",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -115,
+        "awayMoneyline": -105,
+        "spread": -1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401893058",
       "date": "2027-01-03T03:00:00.000Z",
       "homeId": "129764",
       "awayId": "22",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": -325,
+        "awayMoneyline": 260,
+        "spread": -1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401893059",
       "date": "2027-01-03T03:00:00.000Z",
       "homeId": "37",
       "awayId": "17",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": 114,
+        "awayMoneyline": -135,
+        "spread": 1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401893060",
       "date": "2027-01-03T03:00:00.000Z",
       "homeId": "124292",
       "awayId": "12",
-      "odds": null
+      "odds": {
+        "provider": "DraftKings",
+        "homeMoneyline": 105,
+        "awayMoneyline": -125,
+        "spread": 1.5,
+        "total": 6.5
+      }
     },
     {
       "id": "401893061",
