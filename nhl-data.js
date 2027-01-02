@@ -1,5 +1,5 @@
 window.NHL_DATA = {
-  "generatedAt": "2027-01-02T02:00:05.559Z",
+  "generatedAt": "2027-01-02T03:42:49.030Z",
   "season": "2026-27",
   "source": "ESPN",
   "league": "nhl",
@@ -5597,8 +5597,8 @@ window.NHL_DATA = {
       "awayId": "19",
       "odds": {
         "provider": "Draft Kings",
-        "homeMoneyline": -162,
-        "awayMoneyline": 136,
+        "homeMoneyline": -155,
+        "awayMoneyline": 130,
         "spread": -1.5,
         "total": 6.5
       }
@@ -5958,6 +5958,20 @@ window.NHL_DATA = {
       "date": "2027-01-09T02:00:00.000Z",
       "homeId": "17",
       "awayId": "124292",
+      "odds": null
+    },
+    {
+      "id": "401893099",
+      "date": "2027-01-09T03:00:00.000Z",
+      "homeId": "25",
+      "awayId": "9",
+      "odds": null
+    },
+    {
+      "id": "401893100",
+      "date": "2027-01-09T03:00:00.000Z",
+      "homeId": "18",
+      "awayId": "23",
       "odds": null
     }
   ]
